@@ -37,9 +37,11 @@ export function Header({ onWaitlistClick }: { onWaitlistClick: () => void }) {
 
         {/* Desktop Buttons */}
         <div className="hidden md:flex items-center gap-3">
-          <Button variant="ghost" className="text-foreground">
-            Sign In
-          </Button>
+          <Link href="/login">
+            <Button variant="outline" className="text-foreground bg-transparent">
+              Sign In / Sign Up
+            </Button>
+          </Link>
           <Button onClick={onWaitlistClick} className="bg-primary hover:bg-primary/90 text-primary-foreground">
             Join Our Waitlist
           </Button>
@@ -66,9 +68,11 @@ export function Header({ onWaitlistClick }: { onWaitlistClick: () => void }) {
               Contact
             </Link>
             <div className="flex flex-col gap-2 pt-4">
-              <Button variant="ghost" className="w-full text-foreground">
-                Sign In
-              </Button>
+              <Link href="/login" className="w-full">
+                <Button variant="outline" className="w-full text-foreground bg-transparent">
+                  Sign In / Sign Up
+                </Button>
+              </Link>
               <Button
                 onClick={onWaitlistClick}
                 className="w-full bg-primary hover:bg-primary/90 text-primary-foreground"
